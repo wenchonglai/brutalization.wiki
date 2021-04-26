@@ -1,0 +1,20 @@
+- Apr 24 (Sat)
+  - Conceptualize the game idea.
+- Apr 25 (Sun)
+  - Build game object classes. Incorporate BFS and a* algorithms for pathfinding.
+- Apr 26 (Mon)
+  - Complete the unit class with simulation calculatons.
+- Apr 27 (Tue)
+  - Implement the overall rendering framework using Canvas and SVG.
+- Apr 28 (Wed)
+  - Design event listeners and/or menu buttons for user interactivity.
+- Apr 29 (Thu)
+  - Incorporate basic graphics.
+- Apr 30 (Fri)
+  - Incorporate basic AI (if time allows).
+- May 1 (Sat)
+  - Bonus Features
+- May 2 (Sun)
+  - Bonus Features
+- May 3 (Mon)
+  - Bonus Features
